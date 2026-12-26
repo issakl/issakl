@@ -1,41 +1,15 @@
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="orbital-banner.webp">
-  <img alt="Issa Kalloumah, Software Engineer" src="profile-banner.webp" width="1440" height="480">
-</picture>
+<p align="center"><a href="https://issa-kalloumah.is-a.dev/explore"><img src="city/night.svg" width="100%" alt="Issa Kalloumah · Software Engineer · Explore my portfolio in 3D"></a></p>
 
-**I build web and mobile software for shoppers, retailers, and developers.** My work spans full-stack development, Flutter, and applied AI.
+<p align="center"><a href="https://issa-kalloumah.is-a.dev/"><img src="city/link0.svg" width="25%" alt="Portfolio"></a><a href="https://www.linkedin.com/in/issa-kalloumah/"><img src="city/link1.svg" width="25%" alt="LinkedIn"></a><a href="https://issa-kalloumah.is-a.dev/assets/cv/Issa_Kalloumah.pdf"><img src="city/link2.svg" width="25%" alt="Résumé"></a><a href="https://issa-kalloumah.is-a.dev/explore"><img src="city/link3.svg" width="25%" alt="3D tour"></a></p>
 
-[**Explore my portfolio →**](https://issa-kalloumah.is-a.dev/) · [Résumé](https://issa-kalloumah.is-a.dev/assets/cv/Issa_Kalloumah.pdf) · [LinkedIn](https://www.linkedin.com/in/issa-kalloumah/)
+<p align="center"><picture><source media="(max-width: 700px)" srcset="city/about-small.svg"><img src="city/about.svg" width="100%" alt="I build promotions and digital leaflets for Tesco. I built retail apps at OSOSS and an AI tutor for studying. Flutter, Dart, TypeScript, Next.js and NestJS."></picture></p>
 
-## Featured code
+<p align="center"><a href="https://github.com/issakl?tab=overview&from=2026-01-01&to=2026-12-26"><img src="city/skyline.svg" width="100%" alt="Weekly GitHub contributions, January 1 through December 26, 2026. Open the activity calendar."></a></p>
 
-### [StarterCorePackages](https://github.com/issakl/StarterCorePackages)
+<p align="center"><img src="city/projects.svg" width="100%" alt="Selected work"></p>
 
-A reusable Flutter foundation for networking, local storage, localization, shared UI, and code generation. Each package can be versioned and adopted independently.
+<p align="center"><a href="https://github.com/issakl/StarterCorePackages"><img src="city/project0.svg" width="50%" alt="Flutter packages — Shared UI, storage and API code generation"></a><a href="https://issa-kalloumah.is-a.dev/projects#nokia-network-as-code"><img src="city/project1.svg" width="50%" alt="Nokia — Mobile network APIs for app developers"></a></p>
 
-`Flutter` `Dart` `Melos`
+<p align="center"><a href="https://issa-kalloumah.is-a.dev/projects#ososs"><img src="city/project2.svg" width="50%" alt="OSOSS — Four retail apps, from checkout to delivery"></a><a href="https://issa-kalloumah.is-a.dev/projects#dinari"><img src="city/project3.svg" width="50%" alt="Dinari — Exchange rates and currency conversion"></a></p>
 
-<details open>
-<summary><strong>Explore the package map</strong></summary>
-
-<picture>
-  <source media="(prefers-reduced-motion: no-preference)" srcset="package-signal.webp">
-  <img alt="StarterCorePackages Dart workspace with five modules: core, infrastructure, UI, localization, and code generation" src="package-map.webp" width="1320" height="440">
-</picture>
-
-- [Core](https://github.com/issakl/StarterCorePackages/tree/main/starter_core) · Shared entities, results, errors, and enums
-- [Infrastructure](https://github.com/issakl/StarterCorePackages/tree/main/starter_infra) · Networking and local storage
-- [UI](https://github.com/issakl/StarterCorePackages/tree/main/starter_ui) · Shared widgets, theming, and navigation
-- [Localization](https://github.com/issakl/StarterCorePackages/tree/main/starter_localization) · Common translations
-- [Code generation](https://github.com/issakl/StarterCorePackages/tree/main/starter_codegen) · API generation tooling
-
-</details>
-
-## Selected work
-
-- **Tesco** — Built customer-facing pages for digital leaflets and product promotions.
-- **[Nokia Network as Code](https://issa-kalloumah.is-a.dev/projects#nokia-network-as-code)** — Worked on a platform that helps developers use mobile network APIs, including phone number verification.
-- **[OSOSS](https://issa-kalloumah.is-a.dev/projects#ososs)** — Built features across four retail apps covering point of sale, online shopping, orders, and delivery.
-- **AI study app** — Built a self-hosted study app with AI-generated flashcards, quizzes, and a way to review missed cards.
-
-[**View the project gallery →**](https://issa-kalloumah.is-a.dev/projects) · [Explore the portfolio in 3D](https://issa-kalloumah.is-a.dev/explore)
+<p align="center"><a href="https://issa-kalloumah.is-a.dev/projects">All projects</a> · <a href="https://gitlab.com/issakl">GitLab</a> · <a href="https://leetcode.com/u/Issa-Kalloumah/">LeetCode</a> · <a href="https://issa-kalloumah.is-a.dev/#contact"><strong>Get in touch</strong></a></p>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="350" viewBox="0 0 500 350"><title>About Issa</title><style>
+@media (prefers-reduced-motion:no-preference){
+.train{animation:ride 15s -7s linear infinite}
+@keyframes ride{from{transform:translateX(-720px)}to{transform:translateX(670px)}}
+.spark{animation:blink 2.4s ease-in-out infinite alternate}
+.lit{animation:blink 3.2s -2s ease-in-out infinite alternate}
+@keyframes blink{to{opacity:.23}}
+.cursor{animation:blink 0.65s steps(2) infinite alternate}
+.wave{animation:ripple 3s ease-in-out infinite alternate}
+@keyframes ripple{to{transform:translateX(11px);opacity:.45}}
+.meteor{animation:fly 9s linear infinite}
+@keyframes fly{0%,74%{opacity:0}75%{opacity:1}87%,100%{opacity:0;transform:translate(-220px,105px)}}
+.scan{animation:scan 8s linear infinite}
+@keyframes scan{from{transform:translateX(-500px)}to{transform:translateX(520px)}}
+}
+</style><rect x="0" y="0" width="500" height="350" fill="#0a1024" /><text x="20" y="39" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="25" fill="#55f6ed" font-weight="700" text-anchor="start">~/about</text><text x="20" y="80" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="23" fill="#eff5ff" font-weight="400" text-anchor="start">I build digital leaflets and</text><text x="20" y="111" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="23" fill="#eff5ff" font-weight="400" text-anchor="start">promotions for Tesco.</text><text x="20" y="151" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="23" fill="#eff5ff" font-weight="400" text-anchor="start">I built checkout and delivery</text><text x="20" y="182" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="23" fill="#eff5ff" font-weight="400" text-anchor="start">tools at OSOSS.</text><text x="20" y="222" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="23" fill="#eff5ff" font-weight="400" text-anchor="start">I made an AI tutor to quiz me</text><text x="20" y="253" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="23" fill="#eff5ff" font-weight="400" text-anchor="start">on my notes.</text><text x="20" y="298" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="22" fill="#ffc879" font-weight="700" text-anchor="start">Flutter / Dart / TypeScript</text><text x="20" y="329" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="22" fill="#ffc879" font-weight="700" text-anchor="start">Next.js / NestJS</text></svg>

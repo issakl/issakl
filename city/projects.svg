@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="76" viewBox="0 0 1000 76"><title>Selected work</title><style>
+@media (prefers-reduced-motion:no-preference){
+.train{animation:ride 15s -7s linear infinite}
+@keyframes ride{from{transform:translateX(-720px)}to{transform:translateX(670px)}}
+.spark{animation:blink 2.4s ease-in-out infinite alternate}
+.lit{animation:blink 3.2s -2s ease-in-out infinite alternate}
+@keyframes blink{to{opacity:.23}}
+.cursor{animation:blink 0.65s steps(2) infinite alternate}
+.wave{animation:ripple 3s ease-in-out infinite alternate}
+@keyframes ripple{to{transform:translateX(11px);opacity:.45}}
+.meteor{animation:fly 9s linear infinite}
+@keyframes fly{0%,74%{opacity:0}75%{opacity:1}87%,100%{opacity:0;transform:translate(-220px,105px)}}
+.scan{animation:scan 8s linear infinite}
+@keyframes scan{from{transform:translateX(-500px)}to{transform:translateX(520px)}}
+}
+</style><rect x="0" y="0" width="1000" height="76" fill="#0a1024" /><text x="30" y="49" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="28" fill="#55f6ed" font-weight="700" text-anchor="start">~/</text><text x="66" y="49" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="28" fill="#eff5ff" font-weight="700" text-anchor="start">selected work</text><text x="970" y="48" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="18" fill="#b0bddf" font-weight="400" text-anchor="end">OPEN A PROJECT ↗</text><rect x="30" y="70" width="940" height="1" fill="#344269" /><rect x="30" y="69" width="92" height="3" fill="#ff78be" /></svg>

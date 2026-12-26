@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="250" height="76" viewBox="0 0 250 76"><title>Portfolio</title><style>
+@media (prefers-reduced-motion:no-preference){
+.train{animation:ride 15s -7s linear infinite}
+@keyframes ride{from{transform:translateX(-720px)}to{transform:translateX(670px)}}
+.spark{animation:blink 2.4s ease-in-out infinite alternate}
+.lit{animation:blink 3.2s -2s ease-in-out infinite alternate}
+@keyframes blink{to{opacity:.23}}
+.cursor{animation:blink 0.65s steps(2) infinite alternate}
+.wave{animation:ripple 3s ease-in-out infinite alternate}
+@keyframes ripple{to{transform:translateX(11px);opacity:.45}}
+.meteor{animation:fly 9s linear infinite}
+@keyframes fly{0%,74%{opacity:0}75%{opacity:1}87%,100%{opacity:0;transform:translate(-220px,105px)}}
+.scan{animation:scan 8s linear infinite}
+@keyframes scan{from{transform:translateX(-500px)}to{transform:translateX(520px)}}
+}
+</style><rect x="0" y="0" width="250" height="76" fill="#0a1024" /><path d="M7 8H229L243 22V68H7Z" fill="#151e39" stroke="#55f6ed" stroke-width="1.5"/><text x="112" y="47" font-family="Menlo,Consolas,DejaVu Sans Mono,monospace" font-size="28" fill="#eff5ff" font-weight="700" text-anchor="middle">Portfolio</text><path d="M202 45l15-15m-12 0h12v12" fill="none" stroke="#55f6ed" stroke-width="3"/></svg>
