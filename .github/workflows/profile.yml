@@ -1,0 +1,45 @@
+name: Refresh space profile
+
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+    - cron: '21 5 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile.yml'
+      - '.github/refresh.py'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: space-profile
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Sync public identity and refresh weekly activity when due
+        env:
+          GH_TOKEN: ${{ github.token }}
+          OWNER: ${{ github.repository_owner }}
+          MODE: ${{ github.event.schedule == '7,22,37,52 * * * *' && 'identity' || 'all' }}
+        run: python3 .github/refresh.py
+      - name: Publish changed assets
+        run: |
+          git add README.md space/orbit.svg space/constellation.svg
+          if git diff --cached --quiet; then
+            echo "Profile is current."
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh space profile from public GitHub data'
+          git push origin HEAD:main
