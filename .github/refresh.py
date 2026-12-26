@@ -99,7 +99,7 @@ def name_art(name):
 
 def identity(profile):
     name = ' '.join((profile['name'] or '').split()) or profile['login']
-    bio = ' '.join((profile['bio'] or '').split()) or 'Software Engineer'
+    bio = ' '.join((profile['bio'] or '').split()) or 'AI Engineer'
     lines = textwrap.wrap(bio, width=46, max_lines=2, placeholder='…')
     art = name_art(name)
     for i, line in enumerate(lines):
