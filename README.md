@@ -4,7 +4,7 @@
 
 <p align="center"><picture><source media="(max-width: 700px)" srcset="space/about-small.svg"><img src="space/about.svg" width="100%" alt="I build promotions and digital leaflets for Tesco. I built retail apps at OSOSS and an AI tutor for studying. Flutter, Dart, TypeScript, Next.js and NestJS."></picture></p>
 
-<p align="center"><a href="https://github.com/issakl?tab=overview&from=2026-01-01&to=2026-12-26"><img src="space/constellation.svg" width="100%" alt="Weekly GitHub contributions, January 1 through December 26, 2026. Open the activity calendar."></a></p>
+<p align="center"><a href="https://github.com/issakl?tab=overview&from=2025-12-22&to=2026-12-20"><img src="space/constellation.svg" width="100%" alt="Weekly GitHub contributions, 2025-12-22 through 2026-12-20. Open the activity calendar."></a></p>
 
 <p align="center"><a href="https://issa-kalloumah.is-a.dev/projects"><img src="space/projects.svg" width="100%" alt="Selected work"></a></p>
 
