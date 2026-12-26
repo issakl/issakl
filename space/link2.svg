@@ -1,13 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="250" height="76" viewBox="0 0 250 76"><title>Résumé</title><style>
 @media (prefers-reduced-motion:no-preference){
-.train{animation:ride 15s -7s linear infinite}
-@keyframes ride{from{transform:translateX(-720px)}to{transform:translateX(670px)}}
+.satellite{animation:drift 10s ease-in-out infinite alternate}
+.drift{animation:drift 7s -4s ease-in-out infinite alternate-reverse}
+@keyframes drift{from{transform:translate(-50px,17px)}to{transform:translate(59px,-22px)}}
 .spark{animation:blink 2.4s ease-in-out infinite alternate}
 .lit{animation:blink 3.2s -2s ease-in-out infinite alternate}
 @keyframes blink{to{opacity:.23}}
 .cursor{animation:blink 0.65s steps(2) infinite alternate}
-.wave{animation:ripple 3s ease-in-out infinite alternate}
-@keyframes ripple{to{transform:translateX(11px);opacity:.45}}
 .meteor{animation:fly 9s linear infinite}
 @keyframes fly{0%,74%{opacity:0}75%{opacity:1}87%,100%{opacity:0;transform:translate(-220px,105px)}}
 .scan{animation:scan 8s linear infinite}
