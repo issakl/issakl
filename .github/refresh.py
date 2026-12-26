@@ -1,4 +1,5 @@
 """Render the two dynamic sections of the profile using public GitHub data."""
+import hashlib
 import html
 import json
 import os
@@ -148,8 +149,11 @@ def update(readme, filename, section, art, title, dates=None):
         readme = re.sub(r'from=\d{4}-\d\d-\d\d&to=\d{4}-\d\d-\d\d',
                         f'from={start}&to={end}', readme, count=1)
     ET.fromstring(svg)
-    pattern = f'(<img src="{re.escape(str(file))}"[^>]*alt=")[^"]*"'
-    readme, matches = re.subn(pattern, lambda m: m[1]+alt+'"', readme)
+    version = hashlib.sha256(svg.encode()).hexdigest()[:12]
+    pattern = rf'<img src="{re.escape(str(file))}(?:\?v=[a-f0-9]+)?"([^>]*alt=")[^"]*"'
+    def replace_image(match):
+        return f'<img src="{file}?v={version}"{match[1]}{alt}"'
+    readme, matches = re.subn(pattern, replace_image, readme)
     if matches != 1:
         raise ValueError(f'Expected one README image for {file}')
     file.write_text(svg)
