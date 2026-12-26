@@ -164,7 +164,7 @@ def main():
     owner = os.environ['OWNER']
     profile = api('users/' + owner)
     file = Path('README.md')
-    readme = update(file.read_text(), 'orbit.svg', 'identity', *identity(profile))
+    readme = update(file.read_text(), 'ai-orbit.svg', 'identity', *identity(profile))
     if os.environ['MODE'] == 'all':
         today = datetime.now(timezone.utc).date()
         end = today - timedelta(days=today.weekday()+1)

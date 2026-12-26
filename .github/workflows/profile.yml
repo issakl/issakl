@@ -34,7 +34,7 @@ jobs:
         run: python3 .github/refresh.py
       - name: Publish changed assets
         run: |
-          git add README.md space/orbit.svg space/constellation.svg
+          git add README.md space/ai-orbit.svg space/constellation.svg
           if git diff --cached --quiet; then
             echo "Profile is current."
             exit 0

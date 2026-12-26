@@ -1,8 +1,8 @@
-<p align="center"><a href="https://issa-kalloumah.is-a.dev/explore"><img src="space/orbit.svg?v=2ac0d03d76cb" width="100%" alt="Issa Kalloumah · AI Engineer · Explore my portfolio in 3D"></a></p>
+<p align="center"><a href="https://issa-kalloumah.is-a.dev/explore"><img src="space/ai-orbit.svg?v=2ac0d03d76cb" width="100%" alt="Issa Kalloumah · AI Engineer · Explore my portfolio in 3D"></a></p>
 
 <p align="center"><a href="https://issa-kalloumah.is-a.dev/"><img src="space/link0.svg" width="25%" alt="Portfolio"></a><a href="https://www.linkedin.com/in/issa-kalloumah/"><img src="space/link1.svg" width="25%" alt="LinkedIn"></a><a href="https://issa-kalloumah.is-a.dev/assets/cv/Issa_Kalloumah.pdf"><img src="space/link2.svg" width="25%" alt="Résumé"></a><a href="https://issa-kalloumah.is-a.dev/explore"><img src="space/link3.svg" width="25%" alt="3D tour"></a></p>
 
-<p align="center"><picture><source media="(max-width: 700px)" srcset="space/about-small.svg?v=100d655e7aab"><img src="space/about.svg?v=d2124e4d3430" width="100%" alt="I built an AI tutor that turns my notes into flashcards. My MSc research explored how to explain real-time anomaly alerts. I also build customer-facing pages for Tesco."></picture></p>
+<p align="center"><picture><source media="(max-width: 700px)" srcset="space/ai-about-small.svg?v=100d655e7aab"><img src="space/ai-about.svg?v=d2124e4d3430" width="100%" alt="I built an AI tutor that turns my notes into flashcards. My MSc research explored how to explain real-time anomaly alerts. I also build customer-facing pages for Tesco."></picture></p>
 
 <p align="center"><a href="https://issa-kalloumah.is-a.dev/background">Explainable AI research</a> · <a href="https://link.springer.com/chapter/10.1007/978-3-031-41456-5_36">Genetic algorithms paper · ICCCI 2023</a></p>
 
