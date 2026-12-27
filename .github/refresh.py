@@ -1,4 +1,6 @@
 """Render the two dynamic sections of the profile using public GitHub data."""
+from alien_snake import snake_chart
+
 import hashlib
 import html
 import json
@@ -58,15 +60,14 @@ def api(*args):
     return json.loads(subprocess.check_output(['gh', 'api', *args]))
 
 
-def weekly_counts(owner, start, end):
+def daily_counts(owner, start, end):
     result = api('graphql', '-f', 'query=' + QUERY, '-f', 'login=' + owner,
                  '-f', f'start={start}T00:00:00Z', '-f', f'end={end}T23:59:59Z')
     calendar = result['data']['user']['contributionsCollection']['contributionCalendar']
     counts = {day['date']: day['contributionCount']
               for week in calendar['weeks'] for day in week['contributionDays']}
     # A missing date raises before any files are committed.
-    days = [counts[str(start + timedelta(days=i))] for i in range(364)]
-    return [sum(days[i:i+7]) for i in range(0, 364, 7)]
+    return [counts[str(start + timedelta(days=i))] for i in range(364)]
 
 
 def text(x, y, value, size, color, anchor='middle'):
@@ -99,7 +100,7 @@ def name_art(name):
 
 def identity(profile):
     name = ' '.join((profile['name'] or '').split()) or profile['login']
-    bio = ' '.join((profile['bio'] or '').split()) or 'AI Engineer'
+    bio = ' '.join((profile['bio'] or '').split()) or 'AI & Software Engineer'
     lines = textwrap.wrap(bio, width=46, max_lines=2, placeholder='…')
     art = name_art(name)
     for i, line in enumerate(lines):
@@ -150,9 +151,9 @@ def update(readme, filename, section, art, title, dates=None):
                         f'from={start}&to={end}', readme, count=1)
     ET.fromstring(svg)
     version = hashlib.sha256(svg.encode()).hexdigest()[:12]
-    pattern = rf'<img src="{re.escape(str(file))}(?:\?v=[a-f0-9]+)?"([^>]*alt=")[^"]*"'
+    pattern = rf'<img src="(?P<base>(?:https://raw\.githubusercontent\.com/[^/]+/[^/]+/main/)?{re.escape(str(file))})(?:\?v=[a-f0-9]+)?"([^>]*alt=")[^"]*"'
     def replace_image(match):
-        return f'<img src="{file}?v={version}"{match[1]}{alt}"'
+        return f'<img src="{match[1]}?v={version}"{match[2]}{alt}"'
     readme, matches = re.subn(pattern, replace_image, readme)
     if matches != 1:
         raise ValueError(f'Expected one README image for {file}')
@@ -169,7 +170,10 @@ def main():
         today = datetime.now(timezone.utc).date()
         end = today - timedelta(days=today.weekday()+1)
         start = end - timedelta(days=363)
-        weeks = weekly_counts(owner, start, end)
+        days = daily_counts(owner, start, end)
+        weeks = [sum(days[i:i+7]) for i in range(0, len(days), 7)]
+        readme = update(readme, 'alien-snake.svg', 'snake', snake_chart(days, start),
+                        f'Alien snake visiting daily GitHub contributions, {start} through {end}.')
         title = f'Weekly GitHub contributions, {start} through {end}. Open the activity calendar.'
         readme = update(readme, 'constellation.svg', 'activity', chart(weeks, start), title, (start, end))
     file.write_text(readme)

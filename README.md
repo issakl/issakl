@@ -8,6 +8,8 @@
 
 <p align="center"><a href="https://github.com/issakl?tab=overview&from=2025-12-22&to=2026-12-20"><img src="space/constellation.svg?v=a1f069061f49" width="100%" alt="Weekly GitHub contributions, 2025-12-22 through 2026-12-20. Open the activity calendar."></a></p>
 
+<p align="center"><img src="space/alien-snake.svg?v=5b2de4e39c42" width="100%" alt="Alien snake visiting daily GitHub contributions, 2025-12-22 through 2026-12-20."></p>
+
 <p align="center"><a href="https://issa-kalloumah.is-a.dev/projects"><img src="space/projects.svg" width="100%" alt="Selected work"></a></p>
 
 <p align="center"><a href="https://github.com/issakl/StarterCorePackages"><img src="space/project0.svg" width="50%" alt="Flutter packages — Shared UI, storage and API code generation"></a><a href="https://issa-kalloumah.is-a.dev/projects#nokia-network-as-code"><img src="space/project1.svg" width="50%" alt="Nokia — Mobile network APIs for app developers"></a></p>
