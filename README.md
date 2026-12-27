@@ -1,4 +1,4 @@
-<p align="center"><a href="https://issa-kalloumah.is-a.dev/explore"><img src="https://raw.githubusercontent.com/issakl/issakl/main/space/ai-orbit.svg?v=8993faf136a3" width="100%" alt="Issa Kalloumah · AI & Software Engineer · Explore my portfolio in 3D"></a></p>
+<p align="center"><a href="https://issa-kalloumah.is-a.dev/explore"><img src="https://raw.githubusercontent.com/issakl/issakl/main/space/ai-orbit.svg?v=8f07be272f1c" width="100%" alt="Issa Kalloumah · AI &amp; Software Engineer · Explore my portfolio in 3D"></a></p>
 
 <p align="center"><a href="https://issa-kalloumah.is-a.dev/"><img src="space/link0.svg" width="25%" alt="Portfolio"></a><a href="https://www.linkedin.com/in/issa-kalloumah/"><img src="space/link1.svg" width="25%" alt="LinkedIn"></a><a href="https://issa-kalloumah.is-a.dev/assets/cv/Issa_Kalloumah.pdf"><img src="space/link2.svg" width="25%" alt="Résumé"></a><a href="https://issa-kalloumah.is-a.dev/explore"><img src="space/link3.svg" width="25%" alt="3D tour"></a></p>
 
