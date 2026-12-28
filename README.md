@@ -6,9 +6,9 @@
 
 <p align="center"><a href="https://issa-kalloumah.is-a.dev/background">Explainable AI research</a> · <a href="https://link.springer.com/chapter/10.1007/978-3-031-41456-5_36">Genetic algorithms paper · ICCCI 2023</a></p>
 
-<p align="center"><a href="https://github.com/issakl?tab=overview&from=2025-12-22&to=2026-12-20"><img src="space/constellation.svg?v=a1f069061f49" width="100%" alt="Weekly GitHub contributions, 2025-12-22 through 2026-12-20. Open the activity calendar."></a></p>
+<p align="center"><a href="https://github.com/issakl?tab=overview&from=2025-12-29&to=2026-12-27"><img src="space/constellation.svg?v=8fb057780786" width="100%" alt="Weekly GitHub contributions, 2025-12-29 through 2026-12-27. Open the activity calendar."></a></p>
 
-<p align="center"><img src="space/alien-snake.svg?v=5b2de4e39c42" width="100%" alt="Alien snake visiting daily GitHub contributions, 2025-12-22 through 2026-12-20."></p>
+<p align="center"><img src="space/alien-snake.svg?v=6941ed13cffd" width="100%" alt="Alien snake visiting daily GitHub contributions, 2025-12-29 through 2026-12-27."></p>
 
 <p align="center"><a href="https://issa-kalloumah.is-a.dev/projects"><img src="space/projects.svg" width="100%" alt="Selected work"></a></p>
 
